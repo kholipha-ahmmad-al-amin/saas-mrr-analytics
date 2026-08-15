@@ -1,0 +1,8 @@
+{
+  "category": "data",
+  "name": "saas-mrr-analytics",
+  "title": "SaaS MRR Analytics",
+  "description": "Calculates MRR, churn, expansion, and net revenue retention.",
+  "stack": "Python, pandas, Plotly, Streamlit",
+  "kind": "python"
+}
